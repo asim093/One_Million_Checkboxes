@@ -693,7 +693,7 @@
     <script>
         const OIDC_SERVER_URL = "https://oidc-server-be.vercel.app/";
         const CLIENT_ID = "671c904ed6a1bfd17ec18118";
-        const REDIRECT_URI = "http://localhost:5000/callback";
+        const REDIRECT_URI = `${window.location.origin}/callback`;
 
         const socket = io()
         const container = document.getElementById('container');
